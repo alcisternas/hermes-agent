@@ -24,6 +24,10 @@ The command reuses the same credentials and platform adapters that `hermes
 gateway` already uses, so there's no second configuration surface to
 maintain.
 
+For private, profile-global **VS Code ACP completion notices** plus an
+optional two-way Telegram bot, see [ACP results on Telegram](./acp-telegram-results.md).
+`hermes send` alone does not mirror an editor conversation.
+
 ---
 
 ## Quick Start

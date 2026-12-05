@@ -727,6 +727,7 @@ const sidebars: SidebarsConfig = {
         'guides/local-llm-on-mac',
         'guides/daily-briefing-bot',
         'guides/team-telegram-assistant',
+        'guides/acp-telegram-results',
         'guides/python-library',
         'guides/use-mcp-with-hermes',
         'guides/manage-hermes-cloud-with-mcp',
